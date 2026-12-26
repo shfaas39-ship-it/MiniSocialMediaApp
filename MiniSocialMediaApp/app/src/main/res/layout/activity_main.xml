@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#F9FAFB"
@@ -19,6 +20,8 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:minHeight="48dp"
             android:text="Mini Social Media"
             android:textColor="#111827"
             android:textSize="20sp"
@@ -29,6 +32,7 @@
             style="@style/Widget.MaterialComponents.Button.OutlinedButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:minHeight="48dp"
             android:text="خروج"
             android:textColor="#0369A1"
             app:strokeColor="#7DD3FC" />
@@ -57,8 +61,12 @@
                 android:id="@+id/etPostText"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:importantForAutofill="no"
+                android:inputType="textCapSentences|textMultiLine"
+                android:minHeight="48dp"
                 android:minLines="2"
-                android:textColor="#111827" />
+                android:textColor="#111827"
+                android:textColorHint="#4B5563" />
         </com.google.android.material.textfield.TextInputLayout>
 
         <com.google.android.material.button.MaterialButton
@@ -114,7 +122,8 @@
             android:padding="10dp"
             android:scrollbars="vertical"
             android:textColor="#111827"
-            android:textSize="13sp" />
+            android:textSize="13sp"
+            tools:ignore="TextViewEdits" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -126,19 +135,23 @@
             <EditText
                 android:id="@+id/etChatMessage"
                 android:layout_width="0dp"
-                android:layout_height="46dp"
+                android:layout_height="48dp"
                 android:layout_weight="1"
                 android:background="#F3F4F6"
                 android:hint="اكتبي رسالة..."
+                android:importantForAutofill="no"
+                android:inputType="textCapSentences|textMultiLine"
                 android:paddingHorizontal="12dp"
                 android:textColor="#111827"
+                android:textColorHint="#4B5563"
                 android:textSize="14sp" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnSendChat"
                 android:layout_width="wrap_content"
-                android:layout_height="46dp"
+                android:layout_height="48dp"
                 android:layout_marginStart="8dp"
+                android:minWidth="48dp"
                 android:text="إرسال"
                 android:textColor="#0F172A"
                 app:backgroundTint="#BAE6FD"

@@ -34,3 +34,6 @@
 2. نفّذ **File > Sync Project with Gradle Files**.
 3. نفّذ **Build > Clean Project** ثم **Build > Rebuild Project**.
 4. شغّل التطبيق على محاكي أو هاتف Android متصل بالإنترنت.
+## التحميل والعرض
+- **ملف التطبيق (APK):** [MiniSocialMediaApp.apk](./MiniSocialMediaApp.apk)
+- **فيديو العرض (Demo):** ضعي هنا رابط الفيديو على Google Drive أو YouTube
